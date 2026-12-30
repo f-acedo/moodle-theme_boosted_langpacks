@@ -2,9 +2,13 @@
 
 Translations of [Boosted](https://moodle.org/plugins/theme_boosted), a theme for Moodle. The theme itself only includes English.
 
-| Code | Language |
-|---|---|
-| `es` | Spanish |
+| Code | Language | Instructions |
+|---|---|---|
+| `de` | German | [Deutsch](de/README.md) |
+| `es` | Spanish | [Español](es/README.md) |
+| `fr` | French | [Français](fr/README.md) |
+| `it` | Italian | [Italiano](it/README.md) |
+| `pt_br` | Brazilian Portuguese | [Português do Brasil](pt_br/README.md) |
 
 ## Install a language
 
