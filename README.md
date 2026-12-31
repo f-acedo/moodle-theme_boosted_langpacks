@@ -4,6 +4,7 @@ Translations of [Boosted](https://moodle.org/plugins/theme_boosted), a theme for
 
 | Code | Language | Instructions |
 |---|---|---|
+| `ca` | Catalan | [Català](ca/README.md) |
 | `de` | German | [Deutsch](de/README.md) |
 | `es` | Spanish | [Español](es/README.md) |
 | `fr` | French | [Français](fr/README.md) |

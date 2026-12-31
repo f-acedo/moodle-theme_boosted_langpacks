@@ -2,7 +2,7 @@
 
 **Boosted: ein Moodle-Design, das jeder Website in wenigen Minuten ein eigenes Aussehen gibt**
 
-[English](https://github.com/f-acedo/moodle-theme_boosted/blob/main/readme.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Italiano](../it/README.md) · [Português (Brasil)](../pt_br/README.md) · **Deutsch**
+[English](https://github.com/f-acedo/moodle-theme_boosted/blob/main/readme.md) · [Español](../es/README.md) · [Català](../ca/README.md) · [Français](../fr/README.md) · [Italiano](../it/README.md) · [Português (Brasil)](../pt_br/README.md) · **Deutsch**
 
 Boosted ist ein Design für Moodle 4.4 und 4.5 auf der Basis von Boost.
 

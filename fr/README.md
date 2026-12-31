@@ -2,7 +2,7 @@
 
 **Boosted : un thème Moodle pour donner à chaque site sa propre image en quelques minutes**
 
-[English](https://github.com/f-acedo/moodle-theme_boosted/blob/main/readme.md) · [Español](../es/README.md) · **Français** · [Italiano](../it/README.md) · [Português (Brasil)](../pt_br/README.md) · [Deutsch](../de/README.md)
+[English](https://github.com/f-acedo/moodle-theme_boosted/blob/main/readme.md) · [Español](../es/README.md) · [Català](../ca/README.md) · **Français** · [Italiano](../it/README.md) · [Português (Brasil)](../pt_br/README.md) · [Deutsch](../de/README.md)
 
 Boosted est un thème pour Moodle 4.4 et 4.5, basé sur Boost.
 
